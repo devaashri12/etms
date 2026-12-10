@@ -31,12 +31,12 @@ canvas{width:100%;height:100%;image-rendering:pixelated}
 .row small{color:#aaa;font-size:12px}.row span{font-size:15px;font-weight:500}
 .btn{flex:none;background:var(--blue);color:#d9d2ff;border:0;border-radius:24px;height:46px;font-size:15px;cursor:pointer;width:100%}
 .btn.sm{height:40px;margin-top:8px}
-.logo{flex:none;display:flex;align-items:center;justify-content:center;padding:0;margin:0 -12px;width:calc(100% + 24px);height:12dvh;line-height:0}
+.logo{flex:none;display:flex;align-items:center;justify-content:center;padding:0;margin:0 -12px;width:calc(100% + 24px);height:15dvh;line-height:0}
 .logo img{display:block;width:100%;height:100%;max-width:none;object-fit:contain}
 #status main{background:#ece6f7;padding:8px;gap:8px;overflow:hidden}
 .req{flex:1;min-height:0;background:#fff;color:#222;border-radius:4px;padding:8px 12px;display:flex;flex-direction:column;justify-content:space-between;font-size:12.5px}
 .req .h{display:flex;justify-content:space-between;font-weight:700;font-size:14px;border-bottom:1px solid #ddd;padding-bottom:5px}
-.st-Active{color:var(--green)}.st-Cancelled{color:var(--red)}.st-Expired{color:var(--orange)}
+.st-Confirmed{color:var(--green)}.st-Active{color:var(--green)}.st-Cancelled{color:var(--red)}.st-Expired{color:var(--orange)}
 .stops{display:flex;gap:10px;align-items:stretch;font-weight:600}
 .dots{display:flex;flex-direction:column;align-items:center;gap:2px}
 .dots b{width:10px;height:10px;border-radius:50%;background:#2a7a5a}.dots u{width:0;height:12px;border-left:2px dotted #666}.dots em{width:10px;height:10px;border-radius:50%;border:2px solid #b33}
@@ -138,7 +138,7 @@ finder(0,0);finder(n-7,0);finder(0,n-7)})();
 function $(i){return document.getElementById(i)}
 function show(p){$("main").classList.toggle("on",p=="main");$("status").classList.toggle("on",p=="status");menu(false)}
 function menu(o){$("side").classList.toggle("on",o);$("scrim").classList.toggle("on",o)}
-function det(d){$("qrView").style.display=d?"none":"flex";$("detView").style.display=d?"flex":"none"}
+function det(d){$("qrView").style.display=d?"none":"flex";$("detView").style.display=d?"flex":"none";$("viewDet").style.display=d?"none":"block"}
 $("viewDet").onclick=function(){det(true)};
 $("viewQR").onclick=function(){det(false)};
 $("back").onclick=function(){show("main");det(false)};
